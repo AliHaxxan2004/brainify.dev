@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    {
+      "source": "/wearwise-terms",
+      "destination": "/wearwise-terms.html"
+    },
+    {
+      "source": "/wearwise-policy",
+      "destination": "/wearwise-policy.html"
+    },
+  ]
+}
+
