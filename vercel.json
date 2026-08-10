@@ -1,12 +1,4 @@
 {
-  "rewrites": [
-    {
-      "source": "/wearwise-terms",
-      "destination": "/wearwise-terms.html"
-    },
-    {
-      "source": "/wearwise-privacy",
-      "destination": "/wearwise-privacy.html"
-    },
-  ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true
 }
