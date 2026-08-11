@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official support information for WearWise, provided by Brainify SMC Limited.">
+  <meta name="theme-color" content="#0e0d0b">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <link rel="canonical" href="https://brainify.dev/wearwise-support">
+  <title>Support · WearWise</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #0e0d0b;
+      --card: #1a1915;
+      --card-deep: #131210;
+      --cream: #e9e4d7;
+      --cream-bright: #f4f0e6;
+      --cream-shade: #e2dccd;
+      --ink: rgba(240, 236, 227, 0.94);
+      --ink-strong: rgba(240, 236, 227, 0.96);
+      --ink-secondary: rgba(240, 236, 227, 0.64);
+      --ink-muted: rgba(240, 236, 227, 0.44);
+      --hairline: rgba(240, 236, 227, 0.08);
+      --outline: rgba(240, 236, 227, 0.16);
+      --shadow: rgba(0, 0, 0, 0.4);
+      --serif: "Fraunces", "Iowan Old Style", "Baskerville", Georgia, serif;
+      --sans: "Hanken Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--page);
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      background:
+        radial-gradient(circle at 9% 2%, rgba(233, 215, 178, 0.08), transparent 30rem),
+        radial-gradient(circle at 92% 28%, rgba(240, 236, 227, 0.035), transparent 28rem),
+        var(--page);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.65;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      color: var(--page);
+      background: var(--cream);
+    }
+
+    a {
+      color: inherit;
+      text-decoration-color: rgba(233, 228, 215, 0.34);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover {
+      text-decoration-color: var(--cream);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--cream);
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 100;
+      top: 12px;
+      left: 12px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      color: var(--page);
+      background: var(--cream);
+      transform: translateY(-160%);
+      transition: transform 160ms ease-out;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .shell {
+      width: min(1040px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 28px 0 68px;
+    }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      padding: 52px;
+      border: 1px solid var(--hairline);
+      border-radius: 32px;
+      background:
+        linear-gradient(135deg, rgba(240, 236, 227, 0.035), transparent 42%),
+        var(--card-deep);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.26);
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      right: -96px;
+      bottom: -150px;
+      width: 410px;
+      height: 410px;
+      border: 1px solid rgba(240, 236, 227, 0.06);
+      border-radius: 50%;
+      background:
+        repeating-linear-gradient(45deg, transparent 0 9px, rgba(240, 236, 227, 0.025) 9px 10px),
+        repeating-linear-gradient(-45deg, transparent 0 9px, rgba(240, 236, 227, 0.02) 9px 10px);
+      content: "";
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 22px;
+      color: var(--ink-muted);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--cream);
+      box-shadow: 0 0 0 5px rgba(233, 228, 215, 0.08);
+      content: "";
+    }
+
+    h1,
+    h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      letter-spacing: -0.035em;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      color: var(--ink-strong);
+      font-size: clamp(48px, 7vw, 76px);
+      line-height: 0.98;
+    }
+
+    .stitched {
+      position: relative;
+      display: inline-block;
+      font-style: italic;
+    }
+
+    .stitched::after {
+      position: absolute;
+      right: 0.05em;
+      bottom: -0.09em;
+      left: 0.05em;
+      border-bottom: 2px dashed rgba(233, 228, 215, 0.46);
+      content: "";
+    }
+
+    .hero-lead {
+      max-width: 650px;
+      margin: 28px 0 0;
+      color: var(--ink-secondary);
+      font-size: 17px;
+      line-height: 1.75;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 30px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 32px;
+      padding: 6px 11px;
+      border: 1px solid var(--hairline);
+      border-radius: 10px;
+      color: var(--ink-secondary);
+      background: rgba(240, 236, 227, 0.04);
+      font-size: 12px;
+    }
+
+    .meta-pill strong {
+      margin-right: 5px;
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(280px, 0.82fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .support-card {
+      padding: 30px;
+      border: 1px solid var(--hairline);
+      border-radius: 24px;
+      background: var(--card);
+      box-shadow: inset 0 0 0 1px rgba(240, 236, 227, 0.01);
+    }
+
+    .support-card h2 {
+      margin: 0 0 13px;
+      color: var(--ink-strong);
+      font-size: 29px;
+      line-height: 1.12;
+    }
+
+    .support-card p {
+      margin: 0 0 14px;
+      color: var(--ink-secondary);
+    }
+
+    .support-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .email-card {
+      display: flex;
+      min-height: 100%;
+      flex-direction: column;
+      justify-content: space-between;
+      color: rgba(14, 13, 11, 0.76);
+      background:
+        repeating-linear-gradient(45deg, transparent 0 8px, rgba(14, 13, 11, 0.035) 8px 9px),
+        repeating-linear-gradient(-45deg, transparent 0 8px, rgba(14, 13, 11, 0.03) 8px 9px),
+        linear-gradient(135deg, var(--cream-bright), var(--cream-shade));
+      box-shadow: 0 8px 28px rgba(240, 236, 227, 0.08);
+    }
+
+    .email-card h2,
+    .email-card strong,
+    .email-card a {
+      color: var(--page);
+    }
+
+    .email-card p {
+      color: rgba(14, 13, 11, 0.64);
+    }
+
+    .email-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      margin-top: 24px;
+      padding: 12px 18px;
+      border: 1px solid rgba(14, 13, 11, 0.17);
+      border-radius: 999px;
+      color: var(--page);
+      background: rgba(14, 13, 11, 0.06);
+      font-size: 14px;
+      font-weight: 650;
+      text-align: center;
+      text-decoration: none;
+      transition: background 160ms ease-out, transform 160ms ease-out;
+    }
+
+    .email-button:hover {
+      background: rgba(14, 13, 11, 0.1);
+      transform: translateY(-1px);
+    }
+
+    .email-address {
+      margin-top: 13px !important;
+      text-align: center;
+      font-size: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .details {
+      display: grid;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .section-label {
+      display: block;
+      margin-bottom: 13px;
+      color: var(--ink-muted);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .checklist {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+      margin-top: 20px;
+    }
+
+    .check-item {
+      padding: 17px;
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      background: rgba(240, 236, 227, 0.04);
+    }
+
+    .check-item strong {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .check-item span {
+      display: block;
+      color: var(--ink-muted);
+      font-size: 12px;
+      line-height: 1.55;
+    }
+
+    .quiet-note {
+      margin-top: 20px !important;
+      padding: 16px 17px;
+      border-left: 2px solid var(--cream);
+      border-radius: 4px 14px 14px 4px;
+      background: rgba(240, 236, 227, 0.05);
+      font-size: 13px;
+    }
+
+    .legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .legal-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 8px 13px;
+      border: 1px solid var(--outline);
+      border-radius: 999px;
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .legal-links a:hover {
+      color: var(--ink);
+      background: rgba(240, 236, 227, 0.045);
+    }
+
+    .page-footer {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 27px 4px 0;
+      color: var(--ink-muted);
+      font-size: 11px;
+    }
+
+    .page-footer p {
+      margin: 0;
+    }
+
+    .page-footer a {
+      color: var(--ink-secondary);
+    }
+
+    @media (max-width: 760px) {
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .email-card {
+        min-height: auto;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .shell {
+        width: min(100% - 28px, 1040px);
+        padding-top: 16px;
+      }
+
+      .hero {
+        padding: 29px 24px 31px;
+        border-radius: 24px;
+      }
+
+      h1 {
+        font-size: clamp(41px, 13vw, 54px);
+      }
+
+      .hero-lead {
+        font-size: 15px;
+      }
+
+      .meta-pill {
+        width: 100%;
+      }
+
+      .support-card {
+        padding: 25px 21px 26px;
+        border-radius: 20px;
+      }
+
+      .support-card h2 {
+        font-size: 25px;
+      }
+
+      .checklist {
+        grid-template-columns: 1fr;
+      }
+
+      .page-footer {
+        display: grid;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        color: #111;
+        background: #fff;
+      }
+
+      .shell {
+        width: 100%;
+        padding: 0;
+      }
+
+      .hero,
+      .support-card,
+      .email-card {
+        break-inside: avoid;
+        border: 1px solid #ddd;
+        box-shadow: none;
+        color: #111;
+        background: #fff;
+      }
+
+      .hero::after {
+        display: none;
+      }
+
+      h1,
+      .support-card h2,
+      .email-card h2,
+      .email-card strong,
+      .email-card a,
+      .check-item strong {
+        color: #111;
+      }
+
+      .hero-lead,
+      .meta-pill,
+      .support-card p,
+      .email-card p,
+      .check-item span {
+        color: #333;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#support">Skip to support information</a>
+  <div class="shell">
+    <main>
+      <header class="hero">
+        <p class="eyebrow">WearWise support</p>
+        <h1>Help with <span class="stitched">WearWise.</span></h1>
+        <p class="hero-lead">For help with WearWise, contact Brainify SMC Limited. Tell us what happened and we&rsquo;ll use the details you provide to look into it.</p>
+        <div class="hero-meta" aria-label="Support details">
+          <span class="meta-pill"><strong>App</strong> WearWise</span>
+          <span class="meta-pill"><strong>Operator</strong> Brainify SMC Limited</span>
+          <span class="meta-pill"><strong>Support</strong> wearwise@brainify.dev</span>
+        </div>
+      </header>
+
+      <section class="support-grid" id="support" aria-label="Contact WearWise support">
+        <article class="support-card">
+          <span class="section-label">Contact</span>
+          <h2>Tell us what you need help with.</h2>
+          <p>Email WearWise support for help with the app, your account, a purchase or subscription, or a privacy question.</p>
+
+          <div class="checklist" aria-label="Helpful details to include">
+            <div class="check-item">
+              <strong>What you were doing</strong>
+              <span>Describe the screen or action you were using.</span>
+            </div>
+            <div class="check-item">
+              <strong>What happened</strong>
+              <span>Include any message that appeared.</span>
+            </div>
+            <div class="check-item">
+              <strong>Your device</strong>
+              <span>Include your iPhone model and iOS version.</span>
+            </div>
+            <div class="check-item">
+              <strong>A screenshot</strong>
+              <span>Attach one when it helps explain the issue.</span>
+            </div>
+          </div>
+
+          <p class="quiet-note"><strong>Keep sensitive information private.</strong> Do not email passwords or full payment-card details.</p>
+        </article>
+
+        <article class="support-card email-card">
+          <div>
+            <span class="section-label">Email support</span>
+            <h2>We&rsquo;re here to help.</h2>
+            <p>WearWise support is provided by Brainify SMC Limited.</p>
+            <p><strong>Muhammad Ali Hassan</strong></p>
+          </div>
+          <div>
+            <a class="email-button" href="mailto:wearwise@brainify.dev?subject=WearWise%20Support">Email WearWise support</a>
+            <p class="email-address">wearwise@brainify.dev</p>
+          </div>
+        </article>
+      </section>
+
+      <div class="details">
+        <section class="support-card" aria-labelledby="purchases-title">
+          <span class="section-label">Purchases and subscriptions</span>
+          <h2 id="purchases-title">WearWise+ help</h2>
+          <p>If an existing WearWise+ purchase is not appearing, use <strong>Restore Purchases</strong> in WearWise. To manage or cancel a subscription, use your App Store subscription settings.</p>
+          <p>Apple handles App Store billing, subscription management, cancellations, and refund requests. If you still need help connecting your purchase to WearWise, email us.</p>
+        </section>
+
+        <section class="support-card" aria-labelledby="account-title">
+          <span class="section-label">Account and privacy</span>
+          <h2 id="account-title">Your account and data</h2>
+          <p>For help signing in, deleting your account, or making a privacy or personal-data request, contact WearWise support at <a href="mailto:wearwise@brainify.dev">wearwise@brainify.dev</a>.</p>
+          <p>You can also review how WearWise handles information and the terms that apply to the app.</p>
+          <div class="legal-links" aria-label="WearWise legal pages">
+            <a href="https://brainify.dev/wearwise-privacy">Privacy Policy</a>
+            <a href="https://brainify.dev/wearwise-terms">Terms of Use</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="page-footer">
+      <p>&copy; 2026 Brainify SMC Limited. WearWise is operated by Brainify SMC Limited.</p>
+      <a href="#top" aria-label="Back to top">Back to top &uarr;</a>
+    </footer>
+  </div>
+</body>
+</html>
