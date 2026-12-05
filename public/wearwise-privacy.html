@@ -804,6 +804,8 @@ tr:last-child td {
 
   <h3>Device, usage, diagnostics, and support</h3>
   <p>We may collect app version, operating system, device type, language, time zone, notification token, App Store environment, feature activity, sync state, AI usage counts, job and push-delivery status, IP address, request identifiers, server logs, security events, and sanitized crash or performance information. If you contact us, we collect your message, email address, attachments, and information you choose to provide.</p>
+  <p><strong>Product usage analytics.</strong> When <strong>Share usage data</strong> is on, WearWise records interactions such as opening the app, viewing an onboarding step, or reaching a feature limit. It sends these events to WearWise servers with your account or guest identifier, the event name and time, the app version, your App Store country, and limited details such as the feature name or step number.</p>
+  <p>We use these events to understand and improve WearWise. We exclude photos, names, email addresses, text you enter, precise location, and the iOS advertising identifier from these events. We do not use the events for advertising or tracking.</p>
 </section>
 
 <section class="policy-section" id="sources" aria-labelledby="sources-title">
@@ -903,6 +905,7 @@ tr:last-child td {
   <ul>
     <li><strong>Registered accounts:</strong> Account data and user content are generally kept while the account remains active. When deletion completes, we remove them from the active WearWise database and image storage, except for limited records that law, security, fraud prevention, or dispute handling requires us to retain.</li>
     <li><strong>Guest sessions:</strong> The backend is configured to expire a guest workspace after approximately 24 hours of inactivity and remove its server-side records and stored images shortly afterward. Data stored locally on your device remains until the app clears it or you remove the app.</li>
+    <li><strong>Product usage analytics:</strong> A daily cleanup deletes events older than 400 days. We delete events linked to a registered account when account deletion completes. After a guest workspace expires, guest events remain under a random identifier that no longer links to the workspace or its content, until the same retention limit applies.</li>
     <li><strong>Logs and support records:</strong> We keep server, security, diagnostic, and support records only as long as reasonably needed for security, support, legal compliance, fraud prevention, and dispute resolution, after which they are deleted or de-identified.</li>
     <li><strong>Backups:</strong> Deleted data may remain in access-controlled backups until those backups are overwritten in the ordinary backup cycle, unless longer retention is legally required.</li>
     <li><strong>Subscriptions:</strong> Apple and RevenueCat retain transaction information under their own policies. We may retain limited subscription and fraud-prevention records where legally required.</li>
@@ -919,6 +922,7 @@ tr:last-child td {
   <ul>
     <li><strong>Export:</strong> Open <strong>Profile &rarr; Settings &rarr; Export my data</strong> to export account data as JSON.</li>
     <li><strong>Delete an account:</strong> Open <strong>Profile &rarr; Account &rarr; Delete account</strong>. Deletion is permanent and removes the registered account, synced wardrobe, plans, images, and wear history from active WearWise systems.</li>
+    <li><strong>Usage analytics:</strong> Open <strong>Profile &rarr; Settings &rarr; Share usage data</strong> and turn it off. This stops recording product usage events on that device and deletes any events from that device that are still waiting to be sent.</li>
     <li><strong>Manage permissions:</strong> Use iOS Settings to change camera, photo-library, location, and notification permissions.</li>
     <li><strong>Manage subscriptions:</strong> Use your Apple Account subscription settings. Deleting your WearWise account or removing the app does not cancel an Apple subscription.</li>
     <li><strong>Make a privacy request:</strong> Email <a href="mailto:wearwise@brainify.dev">wearwise@brainify.dev</a>. We may need to verify your identity.</li>
