@@ -430,6 +430,10 @@ h1 {
   margin: 0;
 }
 
+.callout p + p {
+  margin-top: 10px;
+}
+
 .renewal-card {
   margin: 22px 0;
   padding: 24px;
@@ -730,7 +734,7 @@ tr:last-child td {
         <h1>Your closet is <span class="stitched">personal.</span></h1>
         <p class="hero-lead">This policy explains what WearWise collects, why we need it, who helps us process it, and the controls you have over your data.</p>
         <div class="hero-meta" aria-label="Policy details">
-          <span class="meta-pill"><strong>Effective</strong> <time datetime="2026-08-11">August 11, 2026</time></span>
+          <span class="meta-pill"><strong>Effective</strong> <time datetime="2026-12-19">December 19, 2026</time></span>
           <span class="meta-pill"><strong>Operator</strong> Brainify SMC Limited</span>
           <span class="meta-pill"><strong>Contact</strong> wearwise@brainify.dev</span>
         </div>
@@ -850,9 +854,13 @@ tr:last-child td {
   <p>We do not intentionally send your password, sign-in token, or payment-card details to an AI provider.</p>
   <div class="callout">
     <strong>Current AI providers</strong>
-    <p><strong>Google Gemini</strong> supports garment, label, styling, and related structured analysis. <strong>OpenAI API image-generation services</strong> support generated look imagery. Requests may pass through infrastructure operated for Brainify before reaching these providers.</p>
+    <p><b>Google Gemini</b> reads the pictures you add: clothes, labels, receipts, looks you want to copy, and things you are thinking of buying. It also helps choose looks and write what the app says about them. When you use Try on, it checks your photo and the finished picture.</p>
+    <p><b>Replicate</b> makes one clean picture of each piece of clothing, from your photo of that piece. It does not receive your Try on photo.</p>
+    <p><b>OpenAI image services</b> make your Try on picture, from the Try on photo you chose and pictures of the clothes.</p>
+    <p>Fit checks are stored in your account. They are not sent to an AI provider.</p>
+    <p>Requests may pass through infrastructure operated for Brainify before reaching these providers.</p>
   </div>
-  <p>Providers may retain limited data for security, abuse prevention, legal compliance, or service operation under their business terms. Learn more in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a>, and <a href="https://openai.com/business-data/">OpenAI business data commitments</a>.</p>
+  <p>Providers may retain limited data for security, abuse prevention, legal compliance, or service operation under their business terms. Learn more in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a>, and <a href="https://openai.com/business-data/">OpenAI business data commitments</a>, and the <a href="https://replicate.com/privacy">Replicate Privacy Policy</a>.</p>
   <p>You may withdraw AI consent prospectively by stopping use of AI features and emailing <a href="mailto:wearwise@brainify.dev">wearwise@brainify.dev</a>. Withdrawal does not affect processing already completed, and features requiring that processing will no longer work.</p>
 </section>
 
@@ -870,7 +878,8 @@ tr:last-child td {
       <tbody>
         <tr><td>Apple</td><td>Sign in with Apple, App Store subscriptions, push notifications, WeatherKit, and iOS permissions. Apple receives information required for the Apple service you use.</td></tr>
         <tr><td>Google</td><td>Google Sign-In and, with your AI permission, Gemini processing of relevant images and context.</td></tr>
-        <tr><td>OpenAI</td><td>With your AI permission, generation of look imagery from relevant reference images and prompts.</td></tr>
+        <tr><td>OpenAI</td><td>With your AI permission, Try on pictures made from your Try on photo and pictures of the clothes.</td></tr>
+        <tr><td>Replicate</td><td>With your AI permission, clean pictures of your clothes made from your photos of them.</td></tr>
         <tr><td>RevenueCat</td><td>Subscription validation and entitlement management using a WearWise user identifier, purchase history, product, transaction, receipt, and entitlement data.</td></tr>
         <tr><td>Cloudflare</td><td>Object storage and delivery of wardrobe, label, fit-check, and generated images through Cloudflare R2.</td></tr>
         <tr><td>Infrastructure providers</td><td>Cloud hosting, databases, caches, backups, email, and security systems needed to operate WearWise.</td></tr>
@@ -904,7 +913,7 @@ tr:last-child td {
   </div>
   <ul>
     <li><strong>Registered accounts:</strong> Account data and user content are generally kept while the account remains active. When deletion completes, we remove them from the active WearWise database and image storage, except for limited records that law, security, fraud prevention, or dispute handling requires us to retain.</li>
-    <li><strong>Guest sessions:</strong> The backend is configured to expire a guest workspace after approximately 24 hours of inactivity and remove its server-side records and stored images shortly afterward. Data stored locally on your device remains until the app clears it or you remove the app.</li>
+    <li><strong>Guest sessions:</strong> The backend is configured to expire a guest workspace after approximately 7 days of inactivity and remove its server-side records and stored images shortly afterward. Data stored locally on your device remains until the app clears it or you remove the app.</li>
     <li><strong>Product usage analytics:</strong> A daily cleanup deletes events older than 400 days. We delete events linked to a registered account when account deletion completes. After a guest workspace expires, guest events remain under a random identifier that no longer links to the workspace or its content, until the same retention limit applies.</li>
     <li><strong>Logs and support records:</strong> We keep server, security, diagnostic, and support records only as long as reasonably needed for security, support, legal compliance, fraud prevention, and dispute resolution, after which they are deleted or de-identified.</li>
     <li><strong>Backups:</strong> Deleted data may remain in access-controlled backups until those backups are overwritten in the ordinary backup cycle, unless longer retention is legally required.</li>
@@ -920,9 +929,9 @@ tr:last-child td {
   </div>
   <p>Depending on where you live, you may have rights to access, correct, export, delete, restrict, or object to processing; withdraw consent; receive a portable copy; appeal our response; or complain to a data-protection authority.</p>
   <ul>
-    <li><strong>Export:</strong> Open <strong>Profile &rarr; Settings &rarr; Export my data</strong> to export account data as JSON.</li>
-    <li><strong>Delete an account:</strong> Open <strong>Profile &rarr; Account &rarr; Delete account</strong>. Deletion is permanent and removes the registered account, synced wardrobe, plans, images, and wear history from active WearWise systems.</li>
-    <li><strong>Usage analytics:</strong> Open <strong>Profile &rarr; Settings &rarr; Share usage data</strong> and turn it off. This stops recording product usage events on that device and deletes any events from that device that are still waiting to be sent.</li>
+    <li><strong>Export:</strong> Open <strong>Profile picture &rarr; Account &rarr; Export my closet</strong> to export account data as JSON.</li>
+    <li><strong>Delete an account:</strong> Open <strong>Profile picture &rarr; Account &rarr; Delete account</strong>. Deletion is permanent and removes the registered account, synced wardrobe, plans, images, and wear history from active WearWise systems.</li>
+    <li><strong>Usage analytics:</strong> Open <strong>Profile picture &rarr; Account &rarr; Share usage data</strong> and turn it off. This stops recording product usage events on that device and deletes any events from that device that are still waiting to be sent.</li>
     <li><strong>Manage permissions:</strong> Use iOS Settings to change camera, photo-library, location, and notification permissions.</li>
     <li><strong>Manage subscriptions:</strong> Use your Apple Account subscription settings. Deleting your WearWise account or removing the app does not cancel an Apple subscription.</li>
     <li><strong>Make a privacy request:</strong> Email <a href="mailto:wearwise@brainify.dev">wearwise@brainify.dev</a>. We may need to verify your identity.</li>
